@@ -7,13 +7,13 @@
 
 /* 좌우 80px을 비우고 푸터 너비에 맞춰 한 줄로 채움 */
 .footer-wordmark {
+  box-sizing: content-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 1.15em;
   padding: 120px 80px 0;
-  font-family: var(--font-display);
-  font-weight: 400;
   font-size: calc((100cqw - 160px) / 6.2);
-  line-height: 1.15;
-  white-space: nowrap;
-  text-align: center;
   color: var(--brand-deep);
 }
 

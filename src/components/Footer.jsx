@@ -1,3 +1,4 @@
+import Wordmark from './Wordmark.jsx'
 import './Footer.css'
 
 // 사업자 정보 — 수업용 가상 정보 (답변 2026-11-16)
@@ -17,9 +18,9 @@ const POLICY_LINKS = ['이용약관', '이용안내', '개인정보처리방침'
 function Footer() {
   return (
     <footer className="footer">
-      <p className="footer-wordmark" lang="en">
-        Green Issue
-      </p>
+      <div className="footer-wordmark">
+        <Wordmark role="img" aria-label="Green Issue" />
+      </div>
       <div className="container footer-inner">
         <div className="footer-row">
           <div className="footer-sns">

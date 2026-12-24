@@ -1,12 +1,4 @@
 /* 디자인 시스템 토큰 — docs/design-system/tokens.json 기준 */
-@font-face {
-  font-family: 'Bague Scout';
-  src: url('./assets/font/Bague Scout DEMO VERSION.ttf') format('truetype');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
 :root {
   /* 색 */
   --surface-page: #fafaf7;
@@ -28,7 +20,6 @@
   --danger: #b3261e;
 
   /* 글꼴 */
-  --font-display: 'Bague Scout', 'Noto Serif KR', serif;
   --font-serif: 'Noto Serif KR', serif;
   --font-sans: 'Pretendard', 'Pretendard Variable', 'IBM Plex Sans KR', 'Noto Sans KR',
     system-ui, sans-serif;

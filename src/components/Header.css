@@ -23,12 +23,9 @@
   color: var(--ink);
 }
 
-/* 푸터와 같은 글꼴(Bague Scout), 24px (답변 2026-11-16) */
-.header-logo span {
-  font-family: var(--font-display);
+/* 푸터와 같은 워드마크 그림(Wordmark.jsx), 24px (답변 2026-11-16) */
+.header-wordmark {
   font-size: 24px;
-  font-weight: 400;
-  letter-spacing: 0.01em;
 }
 
 .header-menu {

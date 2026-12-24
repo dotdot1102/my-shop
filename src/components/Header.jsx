@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { useMember } from '../lib/useMember.js'
 import { cartCount, useCart } from '../lib/useCart.js'
+import Wordmark from './Wordmark.jsx'
 import './Header.css'
 
 // 장바구니 아이콘 + 담은 개수 (PC·모바일 공통, 답변 2026-11-16)
@@ -69,7 +70,7 @@ function Header() {
               strokeLinejoin="round"
             />
           </svg>
-          <span lang="en">Green Issue</span>
+          <Wordmark className="header-wordmark" tracking={0.01} aria-hidden="true" />
         </Link>
         <div className="header-menu">
           <NavLink to="/routine" id="M-02" className="menu-link">
